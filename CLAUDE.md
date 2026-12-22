@@ -2,6 +2,8 @@
 
 App de entrenamiento para alumnos (rutinas, agenda de llamadas, performance) con panel admin.
 
+> **PC nueva:** si falta `node_modules/` (o `client/` / `server/node_modules/`) o git da "dubious ownership", antes de cualquier otra cosa seguí [SETUP-NUEVA-PC.md](SETUP-NUEVA-PC.md) completo, de una sola vez.
+
 ## Reglas de trabajo
 - Cambios modulares: leer solo los archivos que toca el pedido; usar este documento para ubicarlos.
 - Deploy: `git push origin main` → Render autodeploya (~2-3 min). URL: https://gym-app-5yh1.onrender.com
